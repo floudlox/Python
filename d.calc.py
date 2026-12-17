@@ -14,4 +14,4 @@ elif discr == 0:
     x = -b / (2 * a)
     print("x")
 else:
-    print("Нет корней.") def factorial(b):
+    print("Нет корней.")
